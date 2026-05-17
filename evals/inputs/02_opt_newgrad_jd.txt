@@ -1,0 +1,22 @@
+Job Title: Software Engineer, Early in Career
+Google — Mountain View, CA / Hybrid
+
+About the role
+We're hiring new-grad software engineers to join product teams across Google. You'll write production code for systems used by billions, participate in design reviews, and grow alongside seasoned engineers.
+
+Requirements
+- BS/MS in Computer Science or equivalent
+- Strong fluency in at least one of: Python, Java, C++, Go
+- Experience with data structures and algorithms
+- Familiarity with software development best practices: version control, testing, code review
+
+Preferred
+- Internship experience at a tech company
+- Distributed systems coursework or projects
+- Experience with cloud platforms (GCP, AWS, or Azure)
+- Open-source contributions
+
+Responsibilities
+- Design and build features for Google products
+- Write clean, tested, maintainable code
+- Participate in design reviews and on-call rotations

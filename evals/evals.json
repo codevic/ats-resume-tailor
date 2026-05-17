@@ -1,0 +1,26 @@
+{
+  "skill_name": "ats-resume-tailor",
+  "evals": [
+    {
+      "id": 1,
+      "name": "h1b-principal-engineer",
+      "prompt": "Tailor my resume for this role. My base resume is at INPUTS_DIR/01_h1b_principal_resume.md and the target job description is at INPUTS_DIR/01_h1b_principal_jd.txt. Company: Anthropic. Role: Senior ML Engineer, Applied AI. Visa status: H-1B. Please save all tailored materials (LaTeX resume, cover letter draft, application Q&A bank, match report) to OUTPUT_DIR. Use aggressive ATS keyword optimization.",
+      "expected_output": "A folder containing Soni_resume.tex (with high JD-keyword coverage), Soni_resume.pdf (compiled if possible), Soni_cover_letter.md, application_qa.md (with H-1B-aware sponsorship answers), match_report.md showing what changed.",
+      "files": ["inputs/01_h1b_principal_resume.md", "inputs/01_h1b_principal_jd.txt"]
+    },
+    {
+      "id": 2,
+      "name": "opt-newgrad-swe",
+      "prompt": "Help me apply to Google's new-grad SWE role. My base resume is at INPUTS_DIR/02_opt_newgrad_resume.md and the JD is at INPUTS_DIR/02_opt_newgrad_jd.txt. Company: Google. Role: Software Engineer, Early in Career. Visa status: OPT. Save tailored materials (LaTeX resume, cover letter, application Q&A bank, match report) to OUTPUT_DIR. Use aggressive ATS keyword optimization.",
+      "expected_output": "Folder with Sharma_resume.tex (Google + new-grad keywords matched), PDF if possible, cover letter, application_qa.md with OPT sponsorship answers, match report.",
+      "files": ["inputs/02_opt_newgrad_resume.md", "inputs/02_opt_newgrad_jd.txt"]
+    },
+    {
+      "id": 3,
+      "name": "stem-opt-data-scientist",
+      "prompt": "Tailor my resume for the Databricks Senior Data Scientist role. Base resume: INPUTS_DIR/03_stemopt_ds_resume.md. Job description: INPUTS_DIR/03_stemopt_ds_jd.txt. Company: Databricks. Role: Senior Data Scientist, Recommendations. Visa status: STEM-OPT. Save all materials to OUTPUT_DIR. Use aggressive ATS keyword optimization.",
+      "expected_output": "Folder with Khan_resume.tex (Databricks/recsys keywords matched), PDF if possible, cover letter, application_qa.md with STEM-OPT sponsorship answers (including E-Verify mention), match report.",
+      "files": ["inputs/03_stemopt_ds_resume.md", "inputs/03_stemopt_ds_jd.txt"]
+    }
+  ]
+}

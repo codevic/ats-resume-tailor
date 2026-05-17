@@ -1,0 +1,24 @@
+Job Title: Senior ML Engineer, Applied AI
+Anthropic — San Francisco / Remote
+
+About the role
+We are looking for a Senior Machine Learning Engineer to build and deploy production AI systems that improve how millions of developers and businesses interact with Claude. You'll work on agentic workflows, retrieval-augmented generation, prompt engineering, and inference optimization.
+
+Requirements
+- 5+ years of experience building production ML systems
+- Expert Python; strong PyTorch
+- Hands-on experience with Large Language Models (LLMs), fine-tuning (LoRA / QLoRA), and RLHF / DPO
+- Production experience with vector databases (FAISS, Milvus, Pinecone, or pgvector)
+- Experience with LangChain, LangGraph, or similar agent frameworks
+- Familiarity with inference optimization: TensorRT, vLLM, quantization (AWQ / GPTQ)
+
+Preferred
+- Experience deploying on Kubernetes
+- Prior work on retrieval-augmented generation (RAG) at scale
+- Open-source contributions
+- Experience mentoring senior ICs
+
+Responsibilities
+- Design and own end-to-end AI systems for new product surfaces
+- Collaborate with research scientists on prompt engineering and evaluation
+- Drive inference optimization (latency, throughput, cost)

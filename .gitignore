@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# LaTeX byproducts
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.bbl
+*.blg
+
+# Generated output (job-application packets shouldn't be committed)
+job-applications/
+output/
+out/
+
+# Skill-creator workspace and packaged skills (regenerate as needed)
+*-workspace/
+*.skill
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local virtualenvs
+.venv/
+venv/
+env/
+
+# Secrets — never commit real resumes with PII
+*_real_resume.*
+secrets.json
+.env

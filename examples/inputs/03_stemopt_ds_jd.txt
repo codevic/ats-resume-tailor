@@ -1,0 +1,24 @@
+Job Title: Senior Data Scientist, Recommendations
+Databricks — Mountain View / Remote
+
+About the role
+Join the Recommendations team to build ML systems that power personalized experiences for millions of Databricks customers. We're looking for someone who can take an idea from offline experiment to production deployment.
+
+Requirements
+- 3+ years of industry experience in data science or ML engineering
+- Strong Python; SQL fluency
+- Production experience with one of: XGBoost, LightGBM, deep learning recommenders
+- Experience designing and analyzing A/B tests at scale
+- Cloud platform experience (AWS, Azure, or GCP)
+
+Preferred
+- Experience with Spark / Databricks
+- Causal inference background
+- Experience with MLflow or other model lifecycle tools
+- Recommendation systems experience
+
+Responsibilities
+- Design, train, evaluate ranking and recommendation models
+- Run and analyze A/B tests; partner with PM to scope new experiments
+- Build production pipelines (Airflow, MLflow) for model retraining
+- Mentor junior data scientists

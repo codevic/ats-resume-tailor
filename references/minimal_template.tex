@@ -1,0 +1,52 @@
+%-------------------------
+% Minimal ATS-bulletproof resume template
+% No fancy fonts, no graphics, no columns. Pure parseable text.
+%------------------------
+
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, topsep=2pt, itemsep=1pt}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\newcommand{\sectionhead}[1]{%
+  \vspace{8pt}%
+  {\large\bfseries\uppercase{#1}}\\[-2pt]%
+  \rule{\textwidth}{0.6pt}\\[2pt]%
+}
+
+\newcommand{\role}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\%
+  \textit{#3} \hfill \textit{#4}\\[2pt]%
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\LARGE \textbf{{{FULL_NAME}}}}\\[2pt]
+  {{LOCATION}} $\cdot$ {{PHONE}} $\cdot$ \href{mailto:{{EMAIL}}}{{{EMAIL}}} $\cdot$ \href{{{LINKEDIN_URL}}}{{{LINKEDIN_DISPLAY}}}
+\end{center}
+
+\sectionhead{Summary}
+{{SUMMARY}}
+
+\sectionhead{Skills}
+{{SKILLS_BLOCK_FLAT}}
+
+\sectionhead{Experience}
+{{EXPERIENCE_BLOCK_FLAT}}
+
+\sectionhead{Education}
+{{EDUCATION_BLOCK_FLAT}}
+
+{{PROJECTS_SECTION_FLAT}}
+
+{{AWARDS_SECTION_FLAT}}
+
+{{CERTIFICATIONS_SECTION_FLAT}}
+
+\end{document}
